@@ -5,7 +5,6 @@
 
 This repository accompanies the review's pre-registered empirical component: a systematic test of the "m6A compensation for DNA-methylation-driven repression" hypothesis across all 33 TCGA cancer types, including data freezing (149 registered input files with SHA-256 hashes), a pre-specified sensitivity grid (S1–S10), orthogonal validation in seven GEO MeRIP-seq/m6A-seq cohorts, and a post-hoc decomposition analysis (Appendix C amendment #5).
 
-> **Repository name pending owner confirmation**: `m6a-compensation-pancancer`.
 
 ## Repository layout
 
@@ -45,8 +44,8 @@ README.md, DATA_AVAILABILITY.md, .gitignore
 
 ## License
 
-MIT License（占位，待用户确认）— see `LICENSE`（将在确认后添加；未确认前请勿视为已授权）.
+MIT 
 
 ## Citation
 
-If you use this code or results, please cite the associated review article（引用占位，论文 DOI 待分配：[citation to be provided upon publication]）.
+If you use this code or results, please cite the associated review article
