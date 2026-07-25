@@ -3,7 +3,7 @@
 **Code and machine-readable results for the review article:**
 *"Crosstalk between promoter DNA hypermethylation and RNA m6A modification in cancer: mechanisms and a pre-registered pan-cancer atlas analysis"*
 
-This repository accompanies the review's pre-registered empirical component: a systematic test of the "m6A compensation for DNA-methylation-driven repression" hypothesis across all 33 TCGA cancer types, including data freezing (149 registered input files with SHA-256 hashes), a pre-specified sensitivity grid (S1–S10), orthogonal validation in seven GEO MeRIP-seq/m6A-seq cohorts, and a post-hoc decomposition analysis (Appendix C amendment #5).
+This repository accompanies the review's empirical component: a systematic test of the "m6A compensation for DNA-methylation-driven repression" hypothesis across all 33 TCGA cancer types, including data freezing (149 registered input files with SHA-256 hashes), a pre-specified sensitivity grid (S1–S10), orthogonal validation in seven GEO MeRIP-seq/m6A-seq cohorts, and a post-hoc decomposition analysis (Appendix C amendment #5).
 
 
 ## Repository layout
