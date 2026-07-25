@@ -1,0 +1,10 @@
+{
+ "n_tumor_fpkm_cols": 10,
+ "n_genes_fpkm": 49258,
+ "n_m6a_pos": 13089,
+ "n_m6a_neg": 36169,
+ "median_log2fpkm_m6a_pos": 2.282,
+ "median_log2fpkm_m6a_neg": 0.271,
+ "mwu_z": 116.84,
+ "mwu_p_approx": "0"
+}

@@ -1,0 +1,34 @@
+cancer	tcga_tumor_b01_03	tcga_adjacent_b11	gtex_proxy_tissue	gtex_n	protocol_tier	tier_check	note
+ACC	77	0	Adrenal Gland	128	Tier-2	一致	GTEx肾上腺128例可用
+BLCA	407	19	Bladder	9	Tier-1	一致	癌旁19≥10直接用；GTEx膀胱仅9例不需用
+BRCA	1092	113	Breast - Mammary Tissue	179	Tier-1	一致	
+CESC	304	3	Cervix - Ectocervix + Cervix - Endocervix	10	Tier-1b	一致	GTEx宫颈合计10例（6+4）
+CHOL	36	9	（无对应GTEx组织）	0	Tier-1	一致	癌旁9例，n<10标记（方案已含此例外），敏感性用Tier-2w复核
+COAD	288	41	Colon - Transverse + Colon - Sigmoid	308	Tier-1	一致	
+DLBC	47	0	Whole Blood	337	Tier-2	一致	
+ESCA	181	13	Esophagus - Mucosa	273	Tier-1	一致	癌旁13≥10
+GBM	153	5	Brain - Cortex 等脑区	105+	Tier-1b	一致	GTEx多脑区可用（Cortex 105/Frontal 102/Cerebellum 119等）
+HNSC	518	44	Minor Salivary Gland（部分代理）	55	Tier-1	一致	癌旁44≥10直接用
+KICH	66	25	Kidney - Cortex	28	Tier-1	一致	癌旁25≥10
+KIRC	530	72	Kidney - Cortex	28	Tier-1	一致	
+KIRP	288	32	Kidney - Cortex	28	Tier-1	一致	
+LAML	173	0	Whole Blood	337	特殊标记	一致	血液肿瘤单独标记，GTEx全血337例
+LGG	509	0	Brain - Cortex 等脑区	105+	Tier-2	一致	
+LIHC	369	50	Liver	110	Tier-1	一致	
+LUAD	513	59	Lung	288	Tier-1	一致	
+LUSC	498	50	Lung	288	Tier-1	一致	
+MESO	87	0	Lung（胸膜代理）	288	Tier-2	一致	代理组织；若判定不合适降级Tier-2w
+OV	420	0	Ovary	88	Tier-2	一致	
+PAAD	178	4	Pancreas	167	Tier-1b	一致	
+PCPG	177	3	Adrenal Gland	128	Tier-1b	一致	
+PRAD	495	52	Prostate	100	Tier-1	一致	
+READ	92	10	Colon - Sigmoid / Small Intestine（代理）	141	Tier-1	一致	癌旁恰好10例，满足n≥10
+SARC	258	2	Muscle - Skeletal + Adipose（代理）	714	Tier-2	差异记录	实测有2例癌旁（方案预分配假设0）；按方案仍执行Tier-2，差异仅记录
+SKCM	102	1	Skin - Sun Exposed + Not Sun Exposed	557	Tier-1b	一致	
+STAD	414	36	Stomach	175	Tier-1	一致	
+TGCT	148	0	Testis	165	Tier-2	一致	
+THCA	504	59	Thyroid	279	Tier-1	一致	
+THYM	119	2	（GTEx无胸腺）	0	Tier-1b→Tier-2w	差异记录	癌旁仅2例；GTEx无胸腺组织→触发方案Tier-2w条款（"THYM若GTEx胸腺不可得"）
+UCEC	180	23	Uterus	78	Tier-1	一致	注意Toil矩阵UCEC肿瘤180例（少于GDC版430，Toil QC子集）
+UCS	57	0	Uterus	78	Tier-2	一致	
+UVM	79	0	（无对应GTEx组织）	0	Tier-2w	一致	

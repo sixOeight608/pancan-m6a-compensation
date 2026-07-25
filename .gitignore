@@ -1,0 +1,21 @@
+# 大体积原始与中间数据（公开数据源，见 DATA_AVAILABILITY.md）
+data/raw/
+data/processed/
+*.tsv.gz
+*.gz
+
+# 图片（随论文附件发布）
+*.png
+*.pdf
+
+# 稿件与备份
+*.docx
+*备份*
+*_backup*
+
+# 本地日志与缓存
+logs/
+*.log
+__pycache__/
+*.pyc
+.DS_Store

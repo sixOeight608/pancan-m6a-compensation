@@ -1,0 +1,7 @@
+cohort	tcga_cancer	n_tumor_samples	n_normal_samples	dropped_samples	n_genes_tumor_m6a_union	n_HMS_genes	HMS_cohort_m6a_n	HMS_cohort_m6a_pct	HMS_atlas_strict_n	HMS_atlas_strict_pct	HMS_both_n	HMS_jaccard_cohort_vs_atlas	nonHMS_cohort_m6a_pct	HMS_enrichment_fisher_p	key_finding
+GSE196429	COAD	6	6	-	19139	177	131	74.0	161	91.0	121	0.708	75.7	0.735	COAD HMS基因在结直肠肿瘤组织实测m6A覆盖率: 131/177 (74.0%)，Atlas strict 口径 161/177 (91.0%)
+GSE120860	LIHC	8	6	0204.2P(83peaks);0204.4P(67peaks)	11249	10	6	60.0	9	90.0	6	0.667	59.4	0.619	LIHC HMS基因在肝肿瘤组织实测m6A覆盖率（低峰样本已过滤）: 6/10 (60.0%)，Atlas strict 口径 9/10 (90.0%)
+GSE179657	LUAD	7	7	-	13743	24	11	45.8	16	66.7	7	0.35	57.4	0.911	LUAD HMS基因在肺肿瘤组织实测m6A覆盖率（MACS峰×gencode重叠，hg38假定）: 11/24 (45.8%)，Atlas strict 口径 16/24 (66.7%)
+GSE281749	BLCA	9	9	-	19989	22	19	86.4	19	86.4	17	0.81	75.0	0.164	BLCA HMS基因在膀胱肿瘤GLORI单碱基实测覆盖率（最高分辨率证据）: 19/22 (86.4%)，Atlas strict 口径 19/22 (86.4%)
+GSE179907	PAAD	53	23	-	15846	14	10	71.4	12	85.7	9	0.692	71.0	0.617	PAAD HMS基因在胰腺肿瘤实测覆盖率（circRNA host-gene口径，偏低估）: 10/14 (71.4%)，Atlas strict 口径 12/14 (85.7%)
+GSE119168	OV	6	0	-	15113	0	0		0		0	0.0		nan	OV HMS基因在卵巢网膜转移瘤实测覆盖率（Atlas API条件）: 0/0 (nan%)，Atlas strict 口径 0/0 (nan%)

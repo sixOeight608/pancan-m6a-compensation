@@ -1,0 +1,4 @@
+cancer	stratum	n_genes	S_c
+SARC	decile_1	3	-0.4909766571406049
+SARC	matched_control	21	0.01916000884072433
+SARC	HMS_all	21	0.03589887471347275

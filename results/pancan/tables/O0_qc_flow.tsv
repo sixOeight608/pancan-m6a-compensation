@@ -1,0 +1,34 @@
+cancer	organ	tier	tcga_tumor_toil	tcga_adjacent_toil	gtex_n	paired_tumor	hms_genes	genes_in_moduleC	compensated_genes
+ACC	内分泌	Tier-2	77	0	128	76.0	43	43	0
+BLCA	泌尿	Tier-1	407	19	9	406.0	22	22	0
+BRCA	乳腺	Tier-1	1092	113	179	770.0	66	66	0
+CESC	妇科	Tier-1b	304	3	10	301.0	236	236	0
+CHOL	消化道	Tier-1	36	9	0	36.0	57	57	0
+COAD	消化道	Tier-1	288	41	308	270.0	177	176	0
+DLBC	血液	Tier-2	47	0	337	46.0	18	18	0
+ESCA	消化道	Tier-1	181	13	273	158.0	66	66	0
+GBM	神经	Tier-1b	153	5	105	50.0	64	64	0
+HNSC	头颈	Tier-1	518	44	55	511.0	33	33	0
+KICH	泌尿	Tier-1	66	25	28	65.0	9	9	0
+KIRC	泌尿	Tier-1	530	72	28	308.0	21	21	0
+KIRP	泌尿	Tier-1	288	32	28	268.0	19	19	1
+LAML	血液	特殊标记(血液)	173	0	337	109.0	19	19	0
+LGG	神经	Tier-2	509	0	105	507.0	25	25	1
+LIHC	消化道	Tier-1	369	50	110	366.0	10	10	0
+LUAD	肺	Tier-1	513	59	288	451.0	24	24	0
+LUSC	肺	Tier-1	498	50	288	362.0	41	41	0
+MESO	肺(代理)	Tier-2	87	0	288	81.0	5	5	0
+OV	妇科	Tier-2	420	0	88		0	0	0
+PAAD	消化道	Tier-1b	178	4	167	158.0	14	14	0
+PCPG	神经内分泌	Tier-1b	177	3	128	159.0	14	14	0
+PRAD	泌尿	Tier-1	495	52	100	492.0	160	160	0
+READ	消化道	Tier-1	92	10	141	87.0	96	96	0
+SARC	软组织	Tier-2	258	2	714	241.0	23	21	0
+SKCM	皮肤	Tier-1b	102	1	557	102.0	97	97	0
+STAD	消化道	Tier-1	414	36	175	356.0	43	43	0
+TGCT	生殖	Tier-2	148	0	165	147.0	199	199	0
+THCA	内分泌	Tier-1	504	59	279		0	0	0
+THYM	胸腺	Tier-2w	119	2	0	102.0	2	2	0
+UCEC	妇科	Tier-1	180	23	78	173.0	99	99	0
+UCS	妇科	Tier-2	57	0	78	57.0	46	46	0
+UVM	眼	Tier-2w	79	0	0		0	0	0

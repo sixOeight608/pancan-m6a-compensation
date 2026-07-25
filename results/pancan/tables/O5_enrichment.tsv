@@ -1,0 +1,3 @@
+item	n_genes	genes	decision	reason
+正式富集（模块D五判据补偿基因）	2	KIRP:NOTCH3; LGG:CA5B	不执行正式富集	n=2 无统计功效
+探索性富集（放宽D5，D1–D4）	3	BRCA:DDR2; KIRP:NOTCH3; LGG:CA5B	不可行，不执行	集合<20基因，富集检验无意义；明确标注非主判据产物

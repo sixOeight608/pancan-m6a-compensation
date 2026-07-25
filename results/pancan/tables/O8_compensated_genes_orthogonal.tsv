@@ -1,0 +1,3 @@
+compensated_gene	atlas_strict	GSE196429_tumor	GSE196429_normal	GSE120860_tumor	GSE120860_normal	GSE179657_tumor	GSE179657_normal	GSE281749_tumor	GSE281749_normal	GSE179907_tumor	GSE179907_normal	GSE119168_tumor	GSE119168_normal
+KIRP·NOTCH3	True	True	True	True	True	True	True	True	True	True	True	True	False
+LGG·CA5B	True	True	True	True	True	False	False	False	False	True	True	True	False

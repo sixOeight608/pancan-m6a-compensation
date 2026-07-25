@@ -1,0 +1,12 @@
+e4462225a4ecddc3a367c823c6805b93bdec312ec3d951bb74d85b9ee49bd53d *data/raw/TCGA-BLCA.methylation450.tsv.gz
+71f7a02dd9ff849f43e05c6e54a9b8266349c9697601dc0450c9dc30f47679db *data/raw/TCGA-BRCA.methylation450.tsv.gz
+1948a8f5416312d53beb1e6cbaccfd480a64b9d0cf36493cc0eba62ba9a83f2b *data/raw/TCGA-COAD.methylation450.tsv.gz
+54d1289f88628dac929b3fce9cb9b2b1d1e56f66561829cdb75385530b78732e *data/raw/TCGA-ESCA.methylation450.tsv.gz
+a42ff301f7ab3fd80cba7f4ee8e65fb53819682363b32a59e10ef39cf9c09cc7 *data/raw/TCGA-HNSC.methylation450.tsv.gz
+2391b7e7993c0e5941a82c09db9af488074289fbab91967c2ce6e68668fc62a6 *data/raw/TCGA-KIRC.methylation450.tsv.gz
+4c29186d0a778148dea30fe1102b670b1c60548ed89d064c28e9cb002a0dda6b *data/raw/TCGA-LIHC.methylation450.tsv.gz
+e29623cccc87c128c0f4a24e5564676d1f4a15190b2beb147897a06b91d22be9 *data/raw/TCGA-LUAD.methylation450.tsv.gz
+6ab759a4b90d7fec76804320beba9b70f2a966c66ac3e463c4a3d09d35143db1 *data/raw/TCGA-LUSC.methylation450.tsv.gz
+74cd0f4c32c2c067ad96f2b9c4239e80316a1151d3c7b03c0186b59b318aa236 *data/raw/TCGA-READ.methylation450.tsv.gz
+87c3f54e034d7fe693ecf2a8e059b8bc329712bf0703a1e886e6f428db23b29c *data/raw/TCGA-STAD.methylation450.tsv.gz
+f36a8cbfdf29cd14795d1b747d9df03deef4177d10d367aa6027e1fa8b65d34c *data/raw/TCGA-UCEC.methylation450.tsv.gz

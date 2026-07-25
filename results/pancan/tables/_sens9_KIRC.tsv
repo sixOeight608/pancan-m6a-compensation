@@ -1,0 +1,4 @@
+cancer	stratum	n_genes	S_c
+KIRC	decile_1	3	0.1984185980253026
+KIRC	matched_control	21	-0.009679266685737029
+KIRC	HMS_all	21	-0.08623886164399508
